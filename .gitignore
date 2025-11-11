@@ -1,0 +1,13 @@
+# Abaikan environment & file besar
+.venv/
+venv/
+.qtcreator/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.dll
+*.so
+*.exe
+*.log
+*.tmp
