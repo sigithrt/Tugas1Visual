@@ -1,0 +1,4 @@
+- Update formprint.ui with the specified layout
+- Generate ui_formprint.py using pyside6-uic
+- Create print.py with PrintForm class
+- Test the form
