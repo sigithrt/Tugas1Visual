@@ -1,75 +1,16 @@
-# ============================
-# Python & PySide6 Project Git Ignore
-# ============================
-
-# ---- Python bytecode & cache ----
-__pycache__/
-*.py[cod]
-*$py.class
-
-# ---- Virtual environments ----
 venv/
-.venv/
-ENV/
+__pycache__/
+.qtcreator/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.log
+*.bak
+*.tmp
+.idea/
+.vscode/
 env/
-env.bak/
-Scripts/
-Lib/
-Include/
-bin/
-lib/
-pyvenv.cfg
-
-# ---- Qt / PySide6 build & generated files ----
 build/
 dist/
-*.dll
-*.pak
-*.exe
-*.obj
-*.o
-*.so
-*.a
-*.lib
-*.exp
-*.pdb
-
-# ---- Qt Creator IDE project files ----
-.qtcreator/
-*.pro.user
-*.pro.user.*
-*.qrc.depends
-*.qrc.dep
-*.qmlc
-*.jsc
-*.moc
-moc_*.cpp
-ui_*.h
-qrc_*.cpp
-
-# ---- Temporary or system files ----
-*.log
-*.tmp
-*.bak
-*.swp
-*.swo
-Thumbs.db
-Desktop.ini
-
-# ---- VS Code ----
-.vscode/
-.history/
-
-# ---- Installer / build artifacts ----
-*.spec
-*.manifest
-*.db
-*.cfg
-
-# ---- Git itself ----
-.gitignore
-.git/
-
-# ============================
-# END
-# ============================
+*.egg-info/
