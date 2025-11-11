@@ -1,13 +1,22 @@
-# Abaikan environment & file besar
-.venv/
+# Python virtual environments
 venv/
-.qtcreator/
+.venv/
+ENV/
+env/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+
+# Qt Creator / PySide build
+.qtcreator/
+build/
+dist/
 *.dll
-*.so
+*.pak
 *.exe
+*.so
+
+# Misc
 *.log
 *.tmp
